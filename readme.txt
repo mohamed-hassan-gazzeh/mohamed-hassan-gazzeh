@@ -14,7 +14,6 @@
 
 * 🔗 [Project 1](#) – Short description of project 1
 * 🔗 [Project 2](#) – Short description of project 2
-* 🔗 [Project 3](#) – Short description of project 3
 
 ## 📫 Contact
 
